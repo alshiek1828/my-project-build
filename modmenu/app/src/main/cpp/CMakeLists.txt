@@ -1,0 +1,5 @@
+cmake_minimum_required(VERSION 3.18)
+project(modmenu CXX C)
+add_library(modmenu SHARED sfg2_core.cpp mm_jni.c)
+target_compile_options(modmenu PRIVATE -O2 -fPIC)
+target_link_libraries(modmenu log dl)

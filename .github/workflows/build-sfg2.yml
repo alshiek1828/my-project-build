@@ -24,8 +24,8 @@ jobs:
           distribution: temurin
           java-version: '17'
 
-      - name: Install Android SDK + Gradle
         run: |
+          unset ANDROID_HOME
           export ANDROID_SDK_ROOT=$RUNNER_TEMP/android-sdk
           mkdir -p $ANDROID_SDK_ROOT/cmdline-tools/latest
           wget -q https://dl.google.com/android/repository/commandlinetools-linux-11076708_latest.zip -O /tmp/cmdline.zip
